@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consejos - Bloodborne</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Bloodborne</h1>
+  </header>
+
+  <nav>
+  <button class="menu-toggle">☰</button>
+  <ul id="main-menu">
+    <li><a href="index.html">Inicio</a></li>
+    <li class="galeria"><a href="#">Galería</a>
+      <ul class="submenu">
+        <li><a href="#">Arte</a></li>
+        <li><a href="#">Escenarios</a></li>
+        <li><a href="#">Personajes</a></li>
+      </ul>
+    </li>
+    <li><a href="trofeos.html">Trofeos</a></li>
+    <li><a href="consejos.html">Consejos</a></li>
+  </ul>
+</nav>
+
+
+  <div class="hero"></div>
+
+  <section class="info">
+    <div>
+      <h3>Consejos para nuevos cazadores</h3>
+      <p>Bloodborne puede ser brutal para los principiantes. Estos consejos te ayudarán a sobrevivir tus primeras noches en Yharnam:</p>
+      <ul>
+        <li>Aprende a esquivar: el combate se basa en reflejos, no en bloquear.</li>
+        <li>Recupera salud atacando rápido después de recibir daño.</li>
+        <li>Explora cada rincón: siempre hay atajos, ítems y secretos.</li>
+        <li>Sube la vitalidad y destreza primero.</li>
+      </ul>
+    </div>
+
+    <div>
+      <h3>Armas y builds recomendadas</h3>
+      <p>Las armas transformables son la esencia de Bloodborne. Algunas recomendadas para principiantes:</p>
+      <ul>
+        <li><strong>Sierra Espada:</strong> versátil, rápida y con buen daño.</li>
+        <li><strong>Hacha del Cazador:</strong> ideal para principiantes, gran alcance.</li>
+        <li><strong>Bastón Enroscado:</strong> excelente para builds de destreza.</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="social-icons">
+    <a href="https://store.playstation.com/es-pe/product/UP9000-CUSA00900_00-BLOODBORNE000000" target="_blank" title="Comprar Bloodborne">
+      <img src="img/comprar.png" alt="Comprar Bloodborne">
+    </a>
+    <a href="https://www.youtube.com/watch?v=n7n7EqCP9hE" target="_blank" title="Lore de Bloodborne por Fedelobo">
+      <img src="img/lore.avif" alt="Lore Bloodborne Fedelobo">
+    </a>
+    <a href="https://www.youtube.com/watch?v=4ZTaUhh2OsU&list=PLqFIixfnwQW8rgQakL9DS-AnQm9cnY8WD" target="_blank" title="Guía de Bloodborne por PowerBazinga">
+      <img src="img/guia.png" alt="Guía Bloodborne PowerBazinga">
+    </a>
+  </div>
+
+  <footer>
+    © <span>MKLudwig</span> | Briar
+  </footer>
+
+  <script src="script.js"></script>
+
+  <script>
+  const toggleButton = document.querySelector('.menu-toggle');
+  const menu = document.getElementById('main-menu');
+
+  toggleButton.addEventListener('click', () => {
+    menu.classList.toggle('show');
+  });
+</script>
+
+
+
+</body>
+</html>

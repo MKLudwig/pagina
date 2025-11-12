@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MKLudwig - Bloodborne</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Bloodborne</h1>
+  </header>
+
+  <nav>
+  <button class="menu-toggle">☰</button>
+  <ul id="main-menu">
+    <li><a href="index.html">Inicio</a></li>
+    <li class="galeria"><a href="#">Galería</a>
+      <ul class="submenu">
+        <li><a href="#">Arte</a></li>
+        <li><a href="#">Escenarios</a></li>
+        <li><a href="#">Personajes</a></li>
+      </ul>
+    </li>
+    <li><a href="trofeos.html">Trofeos</a></li>
+    <li><a href="consejos.html">Consejos</a></li>
+  </ul>
+</nav>
+
+
+  <div class="hero"></div>
+
+  <section class="info">
+    <div>
+      <h3>Desarrolladora</h3>
+      <p>FromSoftware, Inc. es una compañía japonesa de videojuegos fundada en noviembre de 1986 conocida principalmente por ser los creadores de las series Armored Core, Demon's Souls, King's Field, Otogi, Tenchu, Dark Souls, Bloodborne, Sekiro: Shadows Die Twice y Elden Ring.</p>
+    </div>
+
+    <div>
+      <h3>Lore</h3>
+      <p>La historia gira en torno a la búsqueda de la sangre curativa en la ciudad gótica de Yharnam, que en realidad es una trampa. Los "Grandes", seres primigenios con gran conocimiento, otorgaron su sangre a los tumerios para sanar enfermedades. Sin embargo, su abuso provocó una plaga de bestias y una transformación monstruosa de sus habitantes, lo que llevó a su declive. El jugador debe abrirse paso a través de esta ciudad de pesadilla para descubrir sus oscuros secretos.</p>
+    </div>
+  </section>
+
+  <div class="social-icons">
+    <a href="https://store.playstation.com/es-pe/product/UP9000-CUSA00900_00-BLOODBORNE000000" target="_blank" title="Comprar Bloodborne">
+      <img src="img/comprar.png" alt="Comprar Bloodborne">
+    </a>
+
+    <a href="https://www.youtube.com/watch?v=n7n7EqCP9hE" target="_blank" title="Lore de Bloodborne por Fedelobo">
+      <img src="img/lore.avif" alt="Lore Bloodborne Fedelobo">
+    </a>
+
+    <a href="https://www.youtube.com/watch?v=4ZTaUhh2OsU&list=PLqFIixfnwQW8rgQakL9DS-AnQm9cnY8WD" target="_blank" title="Guía de Bloodborne por PowerBazinga">
+      <img src="img/guia.png" alt="Guía Bloodborne PowerBazinga">
+    </a>
+  </div>
+
+  <footer>
+    © <span>MKLudwig</span> | Briar
+  </footer>
+
+  <script src="script.js"></script>
+
+  <script>
+  const toggleButton = document.querySelector('.menu-toggle');
+  const menu = document.getElementById('main-menu');
+
+  toggleButton.addEventListener('click', () => {
+    menu.classList.toggle('show');
+  });
+</script>
+
+
+</body>
+</html>
